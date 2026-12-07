@@ -54,7 +54,7 @@ required-version = "==0.13.9"
 [dependency-groups]
 dev = [
     {include-group = "test"},
-    "pyrefly==1.5.0",
+    "pyrefly==1.5.2",
     "ruff==0.17.6",
 ]
 test = [
