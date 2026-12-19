@@ -390,7 +390,7 @@ jobs:
       - name: "Set up pinned uv"
         uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
-          version: "0.13.9"
+          version: "0.13.16"
           enable-cache: false
 
       - name: "Generate PEP 740 publish attestations"
